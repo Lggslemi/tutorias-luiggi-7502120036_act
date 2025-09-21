@@ -1,0 +1,11 @@
+{
+  "name": "luiggi/tutorias-luiggi-7502120036",
+  "autoload": {
+    "psr-4": {
+      "App\\": "app/"
+    }
+  },
+  "require": {
+    "firebase/php-jwt": "^6.0"
+  }
+}
